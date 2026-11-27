@@ -1,6 +1,8 @@
 __pycache__/
 .pytest_cache/
 *.pyc
-out/
-data/
 .vscode/
+data/*
+!data/.gitkeep
+out/*
+!out/screen_report.md
