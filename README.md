@@ -66,3 +66,7 @@ tests/         pytest suite
 - **Series effects.** Molecular weight alone separates the labels (AUC 0.76), so part of the signal reflects chemical series, not pure activity.
 - **One target.** Results do not transfer automatically to other targets or to prospective screening.
 - **Ligand-based only.** Docking and ADMET filtering are not part of this version.
+
+## License
+
+Code: MIT.
