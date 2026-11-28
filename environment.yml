@@ -1,0 +1,10 @@
+name: virtual-screening-cdk4
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - rdkit=2026.09.2
+  - pandas=3.1.1
+  - numpy=2.5.5
+  - scikit-learn=1.9.1
+  - pytest=9.2.0

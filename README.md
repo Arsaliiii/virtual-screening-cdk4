@@ -41,6 +41,17 @@ python run_screen.py     # runs both modes over 20 seeds, writes out/
 pytest -q                # 6 tests
 ```
 
+## Run with Docker
+
+```bash
+docker build -t virtual-screening-cdk4 .
+docker run --rm virtual-screening-cdk4          # runs the tests, needs no data
+
+docker run --rm --user "$(id -u):$(id -g)" \
+  -v "$PWD/data:/app/data" -v "$PWD/out:/app/out" \
+  virtual-screening-cdk4 python run_screen.py   # full run, writes out/
+```
+
 Outputs: `out/metrics_standard.csv`, `out/metrics_strict.csv`, `out/screen_report.md`.
 
 Thresholds, library composition, seed count and the strict cutoff are set in `screen/config.py`.
