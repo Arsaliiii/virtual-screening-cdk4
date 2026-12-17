@@ -1,6 +1,6 @@
 # Ligand-Based Virtual Screening Case Study: CDK4/cyclin D1
 
-A reproducible pipeline that ranks a compound library by similarity to known actives, and measures how well that ranking recovers real actives on held-out chemistry. Built as a case study of the prioritization step in an early-stage drug discovery workflow.
+A pipeline that ranks a compound library by similarity to known actives, and measures how well that ranking recovers real actives on held-out chemistry. Built as a case study of the prioritization step in an early-stage drug discovery workflow.
 
 ## Result
 
